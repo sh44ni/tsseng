@@ -1,0 +1,230 @@
+{
+  "metadata": {
+    "home": {
+      "title": "TSS Engineering — Solar, HVAC & Generator Installation | Hyderabad, Pakistan",
+      "description": "Hyderabad's trusted partner for solar panel installation, HVAC systems, and generator services. 150+ projects delivered with certified engineers. Get a free quote today."
+    },
+    "about": {
+      "title": "About TSS Engineering — 12+ Years of Trusted Engineering Solutions",
+      "description": "Learn about TSS Engineering's mission to power Hyderabad with reliable solar, HVAC, and generator solutions. Certified team, 150+ projects, and a commitment to trust."
+    },
+    "services": {
+      "title": "Our Services — Solar Panels, HVAC Systems & Generators | TSS Engineering",
+      "description": "Explore TSS Engineering's comprehensive services: solar power installation, HVAC systems, diesel/gas generators, electrical works, MEP services, and maintenance contracts."
+    },
+    "projects": {
+      "title": "Our Projects — Solar, HVAC & Generator Installations | TSS Engineering",
+      "description": "Browse TSS Engineering's portfolio of 150+ successful installations across Hyderabad and Sindh. Solar farms, commercial HVAC, generator setups, and more."
+    },
+    "contact": {
+      "title": "Contact TSS Engineering — Get a Free Quote | Hyderabad, Sindh",
+      "description": "Reach out to TSS Engineering for solar, HVAC, and generator installation services. Call +92-327-2196629 or fill out our contact form for a free consultation."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "contact": "Contact",
+    "getQuote": "Get a Quote",
+    "language": "Language"
+  },
+  "hero": {
+    "heading": "Powering Hyderabad's",
+    "headingAccent": "Future",
+    "subheading": "Solar · HVAC · Generators — installed with precision, backed by trust.",
+    "cta": "Get a Quote",
+    "ctaSecondary": "Our Work",
+    "stats": {
+      "projects": "150+",
+      "projectsLabel": "Projects Delivered",
+      "years": "12+",
+      "yearsLabel": "Years Experience",
+      "support": "24/7",
+      "supportLabel": "Support Available"
+    }
+  },
+  "services": {
+    "sectionLabel": "Our Services",
+    "sectionTitle": "Engineering Excellence Across Every Domain",
+    "solar": {
+      "title": "Solar Power Systems",
+      "description": "Harness the power of Sindh's abundant sunshine with custom-designed solar installations. From residential rooftop arrays to commercial solar farms, we deliver end-to-end solutions — system design, premium panel procurement, professional installation, and ongoing maintenance.",
+      "features": ["Grid-Tied Systems", "Off-Grid Solutions", "Hybrid Inverters", "Net Metering Setup", "Commercial Solar Farms", "Maintenance & Monitoring"]
+    },
+    "hvac": {
+      "title": "HVAC & Air Conditioning",
+      "description": "Beat the Hyderabad heat with precision-engineered climate control. We install, service, and maintain split units, central air systems, VRF/VRV systems, and industrial ventilation for homes, offices, and factories.",
+      "features": ["Split AC Installation", "Central Air Systems", "VRF/VRV Systems", "Duct Design & Fabrication", "Preventive Maintenance", "Energy Audits"]
+    },
+    "generators": {
+      "title": "Generators — Diesel & Gas",
+      "description": "Never lose power again. TSS supplies, installs, and services diesel and gas generators from 5 KVA to 2000 KVA — covering residential backup, commercial standby, and industrial prime power needs.",
+      "features": ["Diesel Generators", "Gas Generators", "Automatic Transfer Switches", "Load Bank Testing", "AMC Contracts", "Emergency Repairs"]
+    },
+    "electrical": {
+      "title": "Electrical Works",
+      "description": "Complete electrical infrastructure solutions — from wiring and panel installation to transformer commissioning and power factor correction."
+    },
+    "mep": {
+      "title": "MEP Services",
+      "description": "Integrated Mechanical, Electrical, and Plumbing engineering services for commercial and industrial projects."
+    },
+    "cctv": {
+      "title": "CCTV & Security",
+      "description": "Professional CCTV camera installation with remote monitoring, HD/IP cameras, and complete security system integration."
+    },
+    "motorWinding": {
+      "title": "Motor Winding",
+      "description": "Expert motor rewinding and repair services for industrial and commercial electric motors of all capacities."
+    },
+    "amc": {
+      "title": "AMC Contracts",
+      "description": "Annual Maintenance Contracts for solar systems, generators, HVAC, and electrical infrastructure — keeping your systems running at peak performance."
+    },
+    "learnMore": "Learn More",
+    "chatCta": "Need help choosing?",
+    "chatCtaSub": "Chat with our AI assistant"
+  },
+  "whyChoose": {
+    "sectionLabel": "Why Choose TSS",
+    "sectionTitle": "Built on Trust, Driven by Excellence",
+    "years": { "value": "12+", "label": "Years Experience" },
+    "projects": { "value": "150+", "label": "Projects Delivered" },
+    "engineers": { "value": "25+", "label": "Certified Engineers" },
+    "support": { "value": "24/7", "label": "Support Available" }
+  },
+  "recentProjects": {
+    "sectionLabel": "Recent Projects",
+    "sectionTitle": "Our Latest Installations",
+    "viewAll": "View All Projects",
+    "projects": [
+      { "name": "Hari Pura Solar Farm", "location": "Hyderabad, Sindh", "category": "Solar" },
+      { "name": "City Mall HVAC System", "location": "Latifabad, Hyderabad", "category": "HVAC" },
+      { "name": "Textile Factory Generator", "location": "SITE Area, Hyderabad", "category": "Generator" },
+      { "name": "Government Office Solar", "location": "Qasimabad, Hyderabad", "category": "Solar" },
+      { "name": "Hospital Central AC", "location": "Hyderabad, Sindh", "category": "HVAC" },
+      { "name": "Housing Society Backup", "location": "Latifabad, Hyderabad", "category": "Generator" }
+    ]
+  },
+  "testimonials": {
+    "sectionLabel": "Testimonials",
+    "sectionTitle": "What Our Clients Say",
+    "items": [
+      {
+        "quote": "TSS Engineering installed a 500 KVA generator for our factory. Their team was professional, punctual, and the installation was flawless. The after-sales service is equally impressive.",
+        "name": "Sajjad Latif",
+        "location": "SITE Area, Hyderabad",
+        "company": "Latif Textiles",
+        "rating": 5
+      },
+      {
+        "quote": "We hired TSS for complete electrical works in our new commercial plaza. From planning to execution, everything was handled with expertise. Highly recommend their services.",
+        "name": "Abdul Razaque",
+        "location": "Latifabad, Hyderabad",
+        "company": "Razaque Enterprises",
+        "rating": 5
+      },
+      {
+        "quote": "After installing a 10KW solar system with TSS, our electricity bills dropped by 80%. The net metering setup was seamless, and their monitoring support is excellent.",
+        "name": "Dr. Farah Naz",
+        "location": "Qasimabad, Hyderabad",
+        "company": "",
+        "rating": 5
+      }
+    ]
+  },
+  "contact": {
+    "sectionLabel": "Get In Touch",
+    "sectionTitle": "Let's Power Your Next Project",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "service": "Service Interest",
+      "servicePlaceholder": "Select a service",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully! We'll get back to you within 24 hours.",
+      "error": "Something went wrong. Please try again or call us directly."
+    },
+    "info": {
+      "address": "Hyderabad, Sindh, Pakistan",
+      "phone": "+92-327-2196629",
+      "email": "info@tss-eng.com",
+      "hours": "Mon - Sat: 9:00 AM - 6:00 PM"
+    },
+    "chatNote": "Prefer to chat? Our AI assistant is available 24/7"
+  },
+  "about": {
+    "sectionLabel": "About Us",
+    "sectionTitle": "The Story Behind TSS Engineering",
+    "intro": "Founded over a decade ago in the heart of Hyderabad, Sindh, TSS Engineering began with a simple belief: that trust is the foundation of every great project. What started as a small electrical services company has grown into one of Sindh's most respected engineering firms, delivering solar, HVAC, and generator solutions to homes, businesses, and industries across the region.",
+    "mission": {
+      "title": "Our Mission",
+      "text": "To empower communities and businesses in Sindh with reliable, efficient, and sustainable energy solutions — delivered with integrity, technical excellence, and an unwavering commitment to customer satisfaction."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "text": "To be Pakistan's most trusted engineering services company, leading the transition to renewable energy while setting new standards for technical quality and customer care."
+    },
+    "timeline": {
+      "title": "Our Journey",
+      "items": [
+        { "year": "2012", "title": "Founded in Hyderabad", "description": "TSS Engineering established as an electrical services company." },
+        { "year": "2015", "title": "Expanded to Solar", "description": "Added solar panel installation to our service portfolio, responding to growing energy needs." },
+        { "year": "2017", "title": "HVAC Division Launched", "description": "Opened a dedicated HVAC division for residential and commercial climate control." },
+        { "year": "2019", "title": "100th Project Milestone", "description": "Celebrated 100 successful project deliveries across Sindh." },
+        { "year": "2021", "title": "Generator Services Added", "description": "Full generator sales, installation, and AMC services launched." },
+        { "year": "2024", "title": "150+ Projects & Growing", "description": "Expanded team to 25+ certified engineers, serving all of Sindh." }
+      ]
+    },
+    "team": {
+      "title": "Our Team",
+      "description": "A team of certified engineers, skilled technicians, and dedicated project managers committed to delivering excellence."
+    },
+    "certifications": {
+      "title": "Certifications & Accreditations",
+      "items": ["PEC Registered", "ISO 9001:2015", "AEDB Certified", "Authorized Dealer — Leading Brands"]
+    }
+  },
+  "projects": {
+    "sectionLabel": "Our Portfolio",
+    "sectionTitle": "Projects That Speak for Themselves",
+    "filterAll": "All",
+    "filterSolar": "Solar",
+    "filterHVAC": "HVAC",
+    "filterGenerators": "Generators",
+    "viewDetails": "View Details"
+  },
+  "footer": {
+    "tagline": "First Is Trust — Empowering tomorrow with today's technology.",
+    "quickLinks": "Quick Links",
+    "ourServices": "Our Services",
+    "contactUs": "Contact Us",
+    "copyright": "© 2026 TSS Engineering. All rights reserved.",
+    "socialFollow": "Follow Us"
+  },
+  "chatbot": {
+    "title": "TSS Assistant",
+    "subtitle": "Ask me about solar, HVAC, or generators",
+    "placeholder": "Type your message...",
+    "send": "Send",
+    "chips": [
+      "How much does solar installation cost?",
+      "Do you service Hyderabad?",
+      "What generator size do I need?",
+      "Tell me about your warranty"
+    ],
+    "greeting": "Hello! I'm the TSS Engineering AI assistant. How can I help you today? I can answer questions about our solar, HVAC, and generator services."
+  },
+  "common": {
+    "firstIsTrust": "First Is Trust",
+    "readMore": "Read More",
+    "close": "Close",
+    "loading": "Loading...",
+    "backToHome": "Back to Home"
+  }
+}
